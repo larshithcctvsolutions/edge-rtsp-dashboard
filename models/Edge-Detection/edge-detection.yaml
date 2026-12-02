@@ -1,0 +1,12 @@
+stride: 32
+names:
+  0: person
+  1: helmet
+  2: atm
+  3: Chest_Door_Open
+  4: box
+  5: paper
+  6: head
+  7: chair
+  8: fan
+  9: dustbin

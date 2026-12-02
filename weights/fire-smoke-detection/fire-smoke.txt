@@ -1,0 +1,6 @@
+Person
+Fire
+Helmet
+Head
+Light_reflection
+Smoke

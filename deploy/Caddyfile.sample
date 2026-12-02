@@ -1,0 +1,56 @@
+# SCANALITIX EDGE AI — TLS reverse proxy (Caddy)
+#
+# Install:  sudo apt install -y caddy
+# Copy to:  /etc/caddy/Caddyfile   (edit the address and email first)
+# Reload:   sudo systemctl reload caddy
+#
+# The backend must listen only on loopback: set HOST=127.0.0.1 and
+# COOKIE_SECURE=true in .env, then reinstall the service unit with:
+#   SERVICE_USER=pi HOST=127.0.0.1 sudo -E bash scripts/install_service.sh
+#
+# Caddy proxies WebSockets (/ws/v1/stream) without extra configuration.
+
+{
+	email ops@example.com
+}
+
+# ── Public DNS name (automatic Let's Encrypt certificate) ────────────────────
+edge.example.com {
+	encode zstd gzip
+
+	reverse_proxy 127.0.0.1:8000 {
+		header_up X-Forwarded-Proto {scheme}
+		header_up X-Forwarded-Host {host}
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "no-referrer"
+		-Server
+	}
+
+	log {
+		output file /var/log/caddy/edge-access.log {
+			roll_size 10MiB
+			roll_keep 5
+		}
+	}
+}
+
+# ── Isolated site without public DNS ─────────────────────────────────────────
+# Uncomment this block (and comment out the block above) to use Caddy's local
+# CA. Import /var/lib/caddy/.local/share/caddy/pki/authorities/local/root.crt
+# into the operator browser/OS trust store, or expect a certificate warning.
+#
+# https://192.168.1.11 {
+# 	tls internal
+# 	encode zstd gzip
+# 	reverse_proxy 127.0.0.1:8000 {
+# 		header_up X-Forwarded-Proto {scheme}
+# 	}
+# 	header {
+# 		Strict-Transport-Security "max-age=31536000"
+# 		-Server
+# 	}
+# }

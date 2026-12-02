@@ -1,0 +1,8 @@
+stride: 32
+names:
+  0: person
+  1: car
+  2: truck
+  3: auto
+  4: bike
+  5: bus

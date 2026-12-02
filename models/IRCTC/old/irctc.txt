@@ -1,0 +1,9 @@
+hairnet
+no_hairnet
+person
+gloves
+mopping
+broom-stick
+staff-uniform
+no_staff_uniform
+no_gloves

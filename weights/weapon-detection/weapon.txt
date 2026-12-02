@@ -1,0 +1,4 @@
+Stick
+Person
+Gun
+Bag

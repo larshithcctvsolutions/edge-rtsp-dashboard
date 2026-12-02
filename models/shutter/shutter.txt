@@ -1,0 +1,3 @@
+Shutter_Close
+Shutter_Not_Clear
+Shutter_Open

@@ -1,0 +1,50 @@
+# Core
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+python-multipart
+
+# AI / Inference
+ultralytics>=8.0.238
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Computer Vision
+opencv-python-headless>=4.8.1.78
+numpy>=1.26.0
+pillow>=10.0.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Auth
+pyjwt
+cryptography>=41.0
+
+# HTTP Client & Proxy
+httpx>=0.27
+
+# Reporting
+openpyxl>=3.1.2
+
+# Notifications
+requests>=2.31.0
+python-dotenv
+paho-mqtt>=2.0.0
+
+# System monitoring
+psutil>=5.9.0
+scipy>=1.10.0
+
+# YAML
+pyyaml>=6.0
+
+# WebSocket
+websockets>=12.0
+
+# Optional age model CPU execution
+onnxruntime>=1.20.0
+tzdata>=2024.1
+
+slowapi>=0.1.10
+limits>=4.0.0

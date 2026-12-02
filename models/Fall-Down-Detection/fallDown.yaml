@@ -1,0 +1,9 @@
+stride: 32
+names:
+  0: person
+  1: sitting
+  2: bending
+  3: fall_down
+  4: hand
+  5: train
+  6: train_side_view

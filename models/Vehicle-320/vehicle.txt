@@ -1,0 +1,9 @@
+Bus
+Car
+Motorcycle
+Bicycle
+Truck
+Auto
+Pick-up-van
+Tractor
+Licance-Plate

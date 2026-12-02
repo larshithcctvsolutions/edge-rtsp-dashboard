@@ -1,0 +1,13 @@
+.git
+.env
+**/.venv
+**/node_modules
+runtime
+data
+config/local.yaml
+**/__pycache__
+
+backend/.env
+**/runtime
+**/.env
+frontend/dist

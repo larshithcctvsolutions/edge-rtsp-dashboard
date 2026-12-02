@@ -1,0 +1,55 @@
+# Pinned Python dependencies for Raspberry Pi 5 (aarch64, Python 3.13).
+# Versions verified on the deployed Hailo-8 device on 2026-10-20.
+# Install with: backend/.venv/bin/pip install -r requirements-pi.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core
+fastapi==0.143.3
+uvicorn[standard]==0.54.0
+pydantic==2.14.1
+python-multipart==0.0.32
+
+# AI / Inference
+ultralytics==8.4.181
+torch==2.14.1+cpu
+torchvision==0.29.1+cpu
+
+# Computer Vision
+opencv-python-headless==5.0.0.93
+numpy==2.2.4
+pillow==13.0.0
+
+# Database
+SQLAlchemy==2.1.5
+
+# Reporting
+openpyxl==3.1.5
+
+# Auth
+PyJWT==2.10.1
+cryptography==43.0.0
+
+# HTTP Client & Proxy
+httpx==0.28.1
+
+# Notifications
+requests==2.32.3
+python-dotenv==1.2.4
+paho-mqtt==2.1.0
+
+# System monitoring
+psutil==7.2.2
+scipy==1.18.1
+
+# YAML
+PyYAML==6.0.2
+
+# WebSocket
+websockets==17.2
+
+# Optional age model CPU execution
+onnxruntime==1.31.0
+openvino==2026.4.1
+
+# HailoRT (hailort==4.23.0) and hailo-tappas-core are installed by the Hailo
+# driver package, not from PyPI. Do not add them here.

@@ -1,0 +1,11 @@
+Blue
+Black
+Brown
+Green
+Grey
+Orange
+Pink
+Purple
+Red
+White
+Yellow

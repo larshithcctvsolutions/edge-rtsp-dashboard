@@ -1,0 +1,319 @@
+<?xml version="1.0" ?>
+<mapping>
+	<map>
+		<framework name="images" out_port_id="images"/>
+		<IR name="images" out_port_id="0" id="93"/>
+	</map>
+	<map>
+		<framework name="67" out_port_id="67"/>
+		<IR name="Conv_0" out_port_id="2" id="101"/>
+	</map>
+	<map>
+		<framework name="69" out_port_id="69"/>
+		<IR name="Mul_2" out_port_id="1" id="102"/>
+	</map>
+	<map>
+		<framework name="70" out_port_id="70"/>
+		<IR name="Conv_3" out_port_id="2" id="110"/>
+	</map>
+	<map>
+		<framework name="72" out_port_id="72"/>
+		<IR name="Mul_5" out_port_id="1" id="111"/>
+	</map>
+	<map>
+		<framework name="73" out_port_id="73"/>
+		<IR name="Conv_6" out_port_id="2" id="119"/>
+	</map>
+	<map>
+		<framework name="75" out_port_id="75"/>
+		<IR name="Mul_8" out_port_id="1" id="120"/>
+	</map>
+	<map>
+		<framework name="76" out_port_id="76"/>
+		<IR name="Conv_9" out_port_id="2" id="136"/>
+	</map>
+	<map>
+		<framework name="78" out_port_id="78"/>
+		<IR name="Mul_11" out_port_id="1" id="137"/>
+	</map>
+	<map>
+		<framework name="79" out_port_id="79"/>
+		<IR name="Conv_12" out_port_id="2" id="145"/>
+	</map>
+	<map>
+		<framework name="81" out_port_id="81"/>
+		<IR name="Mul_14" out_port_id="1" id="146"/>
+	</map>
+	<map>
+		<framework name="82" out_port_id="82"/>
+		<IR name="Add_15" out_port_id="2" id="148"/>
+	</map>
+	<map>
+		<framework name="83" out_port_id="83"/>
+		<IR name="Conv_16" out_port_id="2" id="160"/>
+	</map>
+	<map>
+		<framework name="85" out_port_id="85"/>
+		<IR name="Mul_18" out_port_id="1" id="161"/>
+	</map>
+	<map>
+		<framework name="86" out_port_id="86"/>
+		<IR name="Concat_19" out_port_id="2" id="163"/>
+	</map>
+	<map>
+		<framework name="87" out_port_id="87"/>
+		<IR name="Conv_20" out_port_id="2" id="170"/>
+	</map>
+	<map>
+		<framework name="89" out_port_id="89"/>
+		<IR name="Mul_22" out_port_id="1" id="171"/>
+	</map>
+	<map>
+		<framework name="90" out_port_id="90"/>
+		<IR name="Conv_23" out_port_id="2" id="179"/>
+	</map>
+	<map>
+		<framework name="92" out_port_id="92"/>
+		<IR name="Mul_25" out_port_id="1" id="180"/>
+	</map>
+	<map>
+		<framework name="93" out_port_id="93"/>
+		<IR name="Conv_26" out_port_id="2" id="188"/>
+	</map>
+	<map>
+		<framework name="95" out_port_id="95"/>
+		<IR name="Mul_28" out_port_id="1" id="189"/>
+	</map>
+	<map>
+		<framework name="96" out_port_id="96"/>
+		<IR name="Conv_29" out_port_id="2" id="205"/>
+	</map>
+	<map>
+		<framework name="98" out_port_id="98"/>
+		<IR name="Mul_31" out_port_id="1" id="206"/>
+	</map>
+	<map>
+		<framework name="99" out_port_id="99"/>
+		<IR name="Conv_32" out_port_id="2" id="214"/>
+	</map>
+	<map>
+		<framework name="101" out_port_id="101"/>
+		<IR name="Mul_34" out_port_id="1" id="215"/>
+	</map>
+	<map>
+		<framework name="102" out_port_id="102"/>
+		<IR name="Add_35" out_port_id="2" id="217"/>
+	</map>
+	<map>
+		<framework name="103" out_port_id="103"/>
+		<IR name="Conv_36" out_port_id="2" id="233"/>
+	</map>
+	<map>
+		<framework name="105" out_port_id="105"/>
+		<IR name="Mul_38" out_port_id="1" id="234"/>
+	</map>
+	<map>
+		<framework name="106" out_port_id="106"/>
+		<IR name="Conv_39" out_port_id="2" id="242"/>
+	</map>
+	<map>
+		<framework name="108" out_port_id="108"/>
+		<IR name="Mul_41" out_port_id="1" id="243"/>
+	</map>
+	<map>
+		<framework name="109" out_port_id="109"/>
+		<IR name="Add_42" out_port_id="2" id="245"/>
+	</map>
+	<map>
+		<framework name="110" out_port_id="110"/>
+		<IR name="Conv_43" out_port_id="2" id="257"/>
+	</map>
+	<map>
+		<framework name="112" out_port_id="112"/>
+		<IR name="Mul_45" out_port_id="1" id="258"/>
+	</map>
+	<map>
+		<framework name="113" out_port_id="113"/>
+		<IR name="Concat_46" out_port_id="2" id="260"/>
+	</map>
+	<map>
+		<framework name="114" out_port_id="114"/>
+		<IR name="Conv_47" out_port_id="2" id="267"/>
+	</map>
+	<map>
+		<framework name="116" out_port_id="116"/>
+		<IR name="Mul_49" out_port_id="1" id="268"/>
+	</map>
+	<map>
+		<framework name="117" out_port_id="117"/>
+		<IR name="Conv_50" out_port_id="2" id="276"/>
+	</map>
+	<map>
+		<framework name="119" out_port_id="119"/>
+		<IR name="Mul_52" out_port_id="1" id="277"/>
+	</map>
+	<map>
+		<framework name="120" out_port_id="120"/>
+		<IR name="Conv_53" out_port_id="2" id="285"/>
+	</map>
+	<map>
+		<framework name="122" out_port_id="122"/>
+		<IR name="Mul_55" out_port_id="1" id="286"/>
+	</map>
+	<map>
+		<framework name="123" out_port_id="123"/>
+		<IR name="Conv_56" out_port_id="2" id="302"/>
+	</map>
+	<map>
+		<framework name="125" out_port_id="125"/>
+		<IR name="Mul_58" out_port_id="1" id="303"/>
+	</map>
+	<map>
+		<framework name="126" out_port_id="126"/>
+		<IR name="Conv_59" out_port_id="2" id="311"/>
+	</map>
+	<map>
+		<framework name="128" out_port_id="128"/>
+		<IR name="Mul_61" out_port_id="1" id="312"/>
+	</map>
+	<map>
+		<framework name="129" out_port_id="129"/>
+		<IR name="Add_62" out_port_id="2" id="314"/>
+	</map>
+	<map>
+		<framework name="130" out_port_id="130"/>
+		<IR name="Conv_63" out_port_id="2" id="330"/>
+	</map>
+	<map>
+		<framework name="132" out_port_id="132"/>
+		<IR name="Mul_65" out_port_id="1" id="331"/>
+	</map>
+	<map>
+		<framework name="133" out_port_id="133"/>
+		<IR name="Conv_66" out_port_id="2" id="339"/>
+	</map>
+	<map>
+		<framework name="135" out_port_id="135"/>
+		<IR name="Mul_68" out_port_id="1" id="340"/>
+	</map>
+	<map>
+		<framework name="136" out_port_id="136"/>
+		<IR name="Add_69" out_port_id="2" id="342"/>
+	</map>
+	<map>
+		<framework name="137" out_port_id="137"/>
+		<IR name="Conv_70" out_port_id="2" id="358"/>
+	</map>
+	<map>
+		<framework name="139" out_port_id="139"/>
+		<IR name="Mul_72" out_port_id="1" id="359"/>
+	</map>
+	<map>
+		<framework name="140" out_port_id="140"/>
+		<IR name="Conv_73" out_port_id="2" id="367"/>
+	</map>
+	<map>
+		<framework name="142" out_port_id="142"/>
+		<IR name="Mul_75" out_port_id="1" id="368"/>
+	</map>
+	<map>
+		<framework name="143" out_port_id="143"/>
+		<IR name="Add_76" out_port_id="2" id="370"/>
+	</map>
+	<map>
+		<framework name="144" out_port_id="144"/>
+		<IR name="Conv_77" out_port_id="2" id="382"/>
+	</map>
+	<map>
+		<framework name="146" out_port_id="146"/>
+		<IR name="Mul_79" out_port_id="1" id="383"/>
+	</map>
+	<map>
+		<framework name="147" out_port_id="147"/>
+		<IR name="Concat_80" out_port_id="2" id="385"/>
+	</map>
+	<map>
+		<framework name="148" out_port_id="148"/>
+		<IR name="Conv_81" out_port_id="2" id="392"/>
+	</map>
+	<map>
+		<framework name="150" out_port_id="150"/>
+		<IR name="Mul_83" out_port_id="1" id="393"/>
+	</map>
+	<map>
+		<framework name="151" out_port_id="151"/>
+		<IR name="Conv_84" out_port_id="2" id="401"/>
+	</map>
+	<map>
+		<framework name="153" out_port_id="153"/>
+		<IR name="Mul_86" out_port_id="1" id="402"/>
+	</map>
+	<map>
+		<framework name="154" out_port_id="154"/>
+		<IR name="Conv_87" out_port_id="2" id="410"/>
+	</map>
+	<map>
+		<framework name="156" out_port_id="156"/>
+		<IR name="Mul_89" out_port_id="1" id="411"/>
+	</map>
+	<map>
+		<framework name="157" out_port_id="157"/>
+		<IR name="Conv_90" out_port_id="2" id="427"/>
+	</map>
+	<map>
+		<framework name="159" out_port_id="159"/>
+		<IR name="Mul_92" out_port_id="1" id="428"/>
+	</map>
+	<map>
+		<framework name="160" out_port_id="160"/>
+		<IR name="Conv_93" out_port_id="2" id="436"/>
+	</map>
+	<map>
+		<framework name="162" out_port_id="162"/>
+		<IR name="Mul_95" out_port_id="1" id="437"/>
+	</map>
+	<map>
+		<framework name="163" out_port_id="163"/>
+		<IR name="Add_96" out_port_id="2" id="439"/>
+	</map>
+	<map>
+		<framework name="164" out_port_id="164"/>
+		<IR name="Conv_97" out_port_id="2" id="451"/>
+	</map>
+	<map>
+		<framework name="166" out_port_id="166"/>
+		<IR name="Mul_99" out_port_id="1" id="452"/>
+	</map>
+	<map>
+		<framework name="167" out_port_id="167"/>
+		<IR name="Concat_100" out_port_id="2" id="454"/>
+	</map>
+	<map>
+		<framework name="168" out_port_id="168"/>
+		<IR name="Conv_101" out_port_id="2" id="461"/>
+	</map>
+	<map>
+		<framework name="170" out_port_id="170"/>
+		<IR name="Mul_103" out_port_id="1" id="462"/>
+	</map>
+	<map>
+		<framework name="171" out_port_id="171"/>
+		<IR name="Conv_104" out_port_id="2" id="470"/>
+	</map>
+	<map>
+		<framework name="173" out_port_id="173"/>
+		<IR name="Mul_106" out_port_id="1" id="471"/>
+	</map>
+	<map>
+		<framework name="174" out_port_id="174"/>
+		<IR name="GlobalAveragePool_107" out_port_id="2" id="474"/>
+	</map>
+	<map>
+		<framework name="175" out_port_id="175"/>
+		<IR name="Flatten_108" out_port_id="2" id="476"/>
+	</map>
+	<map>
+		<framework name="output0" out_port_id="output0"/>
+		<IR name="output0" out_port_id="2" id="483"/>
+	</map>
+</mapping>

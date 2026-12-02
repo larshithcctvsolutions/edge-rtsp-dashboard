@@ -1,0 +1,78 @@
+# ── Virtual Environments ──
+.venv/
+**/.venv/
+venv/
+**/venv/
+env/
+**/env/
+
+# ── Environment & Secrets ──
+.env
+*.env.local
+
+# ── Python Artifacts ──
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# ── Frontend & Node ──
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Runtime, Storage & Data ──
+data/snapshots/*
+!data/snapshots/.gitkeep
+data/faces/*
+!data/faces/.gitkeep
+*.db
+*.sqlite
+data/database/*.db
+data/database/*.sqlite
+data/mediamtx/*
+data/door-state/
+runtime/
+deploy.zip
+*.log
+
+# ── Model Weights (All consolidated in weights/) ──
+weights/**/*.png
+weights/**/*.jpg
+weights/**/*.csv
+weights/**/last.pt
+weights/**/*.wts
+weights/age/model.download
+*.engine
+*.hef
+!weights/**/*.hef
+models/**/*.png
+models/**/*.jpg
+models/**/*.csv
+models/**/events.out.tfevents*
+scratch/
+
+# ── Archives & Extracted Models ──
+*.tar.gz
+*.tar
+unpacked_models/
+
+# ── OS & IDE ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+config/local.yaml
+*.db-wal
+*.db-shm
+frontend/dist-check/

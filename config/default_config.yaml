@@ -1,0 +1,54 @@
+site:
+  id: SITE-001
+  name: Edge Camera Server
+cameras: []
+inference:
+  backend: auto
+  cpu_threads: 2
+  image_size: 640
+  stale_frame_seconds: 5
+active_models:
+  - person_vehicle
+  - face_detection
+  - weapon
+  - fire_smoke
+  - fall_detection
+  - animal
+  - helmet
+  - mask
+  - gender
+  - age_estimation
+  - door_state
+tracking:
+  enabled: true
+  lost_timeout_seconds: 3
+events:
+  confirmation_frames: 2
+  person_cooldown_seconds: 45
+  anonymous_cooldown_seconds: 45
+  object_cooldown_seconds: 60
+  site_wide_person_cooldown: false
+  cross_camera_deduplication: true
+  cross_camera_cooldown_seconds: 60
+  same_camera_cooldown_seconds: 45
+  reid_similarity_threshold: 0.85
+  body_identity_enabled: true
+  # Body appearance is not biometric. Keep a high bar so common clothing
+  # colours do not label strangers as known staff.
+  body_similarity_threshold: 0.90
+  body_cross_camera_similarity_threshold: 0.94
+  body_confirmation_hits: 4
+storage:
+  retention_days: 30
+  max_disk_usage_percent: 80
+health:
+  watchdog_enabled: true
+  check_interval_seconds: 15
+  camera_offline_seconds: 10
+  camera_re_alert_seconds: 1800
+  disk_alert_percent: 85
+  disk_re_alert_seconds: 3600
+  low_disk_clip_pause_percent: 92
+  thermal_alert_celsius: 79
+  thermal_re_alert_seconds: 900
+  hailo_alert_enabled: true

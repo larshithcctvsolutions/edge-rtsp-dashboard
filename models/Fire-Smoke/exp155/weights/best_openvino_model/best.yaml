@@ -1,0 +1,8 @@
+stride: 32
+names:
+  0: person
+  1: fire
+  2: helmet
+  3: head
+  4: light_reflection
+  5: smoke

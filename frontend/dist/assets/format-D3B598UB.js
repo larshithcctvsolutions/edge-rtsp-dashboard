@@ -1,0 +1,1 @@
+function o(r,s=1){const e=Number(r);if(!Number.isFinite(e)||e<=0)return"0 B";if(e<1024)return`${Math.round(e)} B`;const i=["KB","MB","GB","TB"];let t=e/1024,n=0;for(;t>=1024&&n<i.length-1;)t/=1024,n+=1;const u=t>=100?0:s;return`${t.toFixed(u)} ${i[n]}`}export{o as f};

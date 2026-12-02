@@ -1,0 +1,5 @@
+person
+crm_van
+car
+truck
+auto

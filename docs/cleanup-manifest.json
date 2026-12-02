@@ -1,0 +1,2154 @@
+[
+  {
+    "path": "cleanup_db_events.py",
+    "bytes": 2881
+  },
+  {
+    "path": "grab_frames.py",
+    "bytes": 880
+  },
+  {
+    "path": "inspect_evt.py",
+    "bytes": 835
+  },
+  {
+    "path": "scan_persons.py",
+    "bytes": 768
+  },
+  {
+    "path": "scratch_test.py",
+    "bytes": 1191
+  },
+  {
+    "path": "test_cams.py",
+    "bytes": 1001
+  },
+  {
+    "path": "test_frames",
+    "bytes": 1787876
+  },
+  {
+    "path": "backend/legacy_models",
+    "bytes": 25731993
+  },
+  {
+    "path": "backend/yolov8n-pose.pt",
+    "bytes": 6832633
+  },
+  {
+    "path": "backend/yolov8n.pt",
+    "bytes": 6549796
+  },
+  {
+    "path": "backend/Dockerfile.backend",
+    "bytes": 463
+  },
+  {
+    "path": "backend/.env.example",
+    "bytes": 678
+  },
+  {
+    "path": "backend/requirements.txt",
+    "bytes": 24
+  },
+  {
+    "path": "backend/alembic",
+    "bytes": 6462
+  },
+  {
+    "path": "backend/alembic.ini",
+    "bytes": 5008
+  },
+  {
+    "path": "backend/app/ai/cpu.py",
+    "bytes": 2667
+  },
+  {
+    "path": "frontend/README.md",
+    "bytes": 1157
+  },
+  {
+    "path": "frontend/public/vite.svg",
+    "bytes": 1497
+  },
+  {
+    "path": "frontend/src/assets",
+    "bytes": 4126
+  },
+  {
+    "path": "frontend/src/App.css",
+    "bytes": 66
+  },
+  {
+    "path": "frontend/src/logo.js",
+    "bytes": 972
+  },
+  {
+    "path": "frontend/dist-check",
+    "bytes": 326463
+  },
+  {
+    "path": "requirements-pi.txt",
+    "bytes": 2226
+  },
+  {
+    "path": "scripts/check_dist.py",
+    "bytes": 787
+  },
+  {
+    "path": "scripts/check_status.py",
+    "bytes": 676
+  },
+  {
+    "path": "scripts/cleanup.py",
+    "bytes": 1744
+  },
+  {
+    "path": "scripts/cleanup_remote.py",
+    "bytes": 625
+  },
+  {
+    "path": "scripts/debug_remote.py",
+    "bytes": 436
+  },
+  {
+    "path": "scripts/deploy.py",
+    "bytes": 4862
+  },
+  {
+    "path": "scripts/deploy_pi.py",
+    "bytes": 9328
+  },
+  {
+    "path": "scripts/fetch_logs.py",
+    "bytes": 918
+  },
+  {
+    "path": "scripts/fix_deps.py",
+    "bytes": 920
+  },
+  {
+    "path": "scripts/fix_multipart.py",
+    "bytes": 572
+  },
+  {
+    "path": "scripts/fix_py_deps.py",
+    "bytes": 902
+  },
+  {
+    "path": "scripts/restart_service.py",
+    "bytes": 738
+  },
+  {
+    "path": "scripts/setup_system.sh",
+    "bytes": 456
+  },
+  {
+    "path": "scripts/test_config.py",
+    "bytes": 560
+  },
+  {
+    "path": "scripts/test_path.py",
+    "bytes": 856
+  },
+  {
+    "path": "runtime/edge-tests-ghsvufjf",
+    "bytes": 0
+  },
+  {
+    "path": "runtime/edge-tests-msm4h807",
+    "bytes": 0
+  },
+  {
+    "path": "runtime/edge-tests-n39mpwl9",
+    "bytes": 0
+  },
+  {
+    "path": "runtime/edge-tests-y1pbfuwe",
+    "bytes": 32768
+  },
+  {
+    "path": "weights/weapon-model/exp/BoxF1_curve.png",
+    "bytes": 203452
+  },
+  {
+    "path": "weights/weapon-model/exp/BoxPR_curve.png",
+    "bytes": 132234
+  },
+  {
+    "path": "weights/weapon-model/exp/BoxP_curve.png",
+    "bytes": 158977
+  },
+  {
+    "path": "weights/weapon-model/exp/BoxR_curve.png",
+    "bytes": 175618
+  },
+  {
+    "path": "weights/weapon-model/exp/confusion_matrix.png",
+    "bytes": 119334
+  },
+  {
+    "path": "weights/weapon-model/exp/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/weapon-model/exp/labels.jpg",
+    "bytes": 142171
+  },
+  {
+    "path": "weights/weapon-model/exp/labels_correlogram.jpg",
+    "bytes": 280540
+  },
+  {
+    "path": "weights/weapon-model/exp/MaskF1_curve.png",
+    "bytes": 205259
+  },
+  {
+    "path": "weights/weapon-model/exp/MaskPR_curve.png",
+    "bytes": 134501
+  },
+  {
+    "path": "weights/weapon-model/exp/MaskP_curve.png",
+    "bytes": 163124
+  },
+  {
+    "path": "weights/weapon-model/exp/MaskR_curve.png",
+    "bytes": 173386
+  },
+  {
+    "path": "weights/weapon-model/exp/opt.yaml",
+    "bytes": 1037
+  },
+  {
+    "path": "weights/weapon-model/exp/results.csv",
+    "bytes": 48792
+  },
+  {
+    "path": "weights/weapon-model/exp/results.png",
+    "bytes": 320431
+  },
+  {
+    "path": "weights/weapon-model/exp/train_batch0.jpg",
+    "bytes": 521049
+  },
+  {
+    "path": "weights/weapon-model/exp/train_batch1.jpg",
+    "bytes": 547542
+  },
+  {
+    "path": "weights/weapon-model/exp/train_batch2.jpg",
+    "bytes": 528837
+  },
+  {
+    "path": "weights/weapon-model/exp/val_batch0_labels.jpg",
+    "bytes": 250863
+  },
+  {
+    "path": "weights/weapon-model/exp/val_batch0_pred.jpg",
+    "bytes": 255587
+  },
+  {
+    "path": "weights/weapon-model/exp/val_batch1_labels.jpg",
+    "bytes": 250545
+  },
+  {
+    "path": "weights/weapon-model/exp/val_batch1_pred.jpg",
+    "bytes": 253341
+  },
+  {
+    "path": "weights/weapon-model/exp/val_batch2_labels.jpg",
+    "bytes": 250798
+  },
+  {
+    "path": "weights/weapon-model/exp/val_batch2_pred.jpg",
+    "bytes": 253975
+  },
+  {
+    "path": "weights/weapon-model/exp3/BoxF1_curve.png",
+    "bytes": 197066
+  },
+  {
+    "path": "weights/weapon-model/exp3/BoxPR_curve.png",
+    "bytes": 130423
+  },
+  {
+    "path": "weights/weapon-model/exp3/BoxP_curve.png",
+    "bytes": 158750
+  },
+  {
+    "path": "weights/weapon-model/exp3/BoxR_curve.png",
+    "bytes": 175422
+  },
+  {
+    "path": "weights/weapon-model/exp3/confusion_matrix.png",
+    "bytes": 120215
+  },
+  {
+    "path": "weights/weapon-model/exp3/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/weapon-model/exp3/labels.jpg",
+    "bytes": 140821
+  },
+  {
+    "path": "weights/weapon-model/exp3/labels_correlogram.jpg",
+    "bytes": 276047
+  },
+  {
+    "path": "weights/weapon-model/exp3/MaskF1_curve.png",
+    "bytes": 199720
+  },
+  {
+    "path": "weights/weapon-model/exp3/MaskPR_curve.png",
+    "bytes": 133908
+  },
+  {
+    "path": "weights/weapon-model/exp3/MaskP_curve.png",
+    "bytes": 158451
+  },
+  {
+    "path": "weights/weapon-model/exp3/MaskR_curve.png",
+    "bytes": 173289
+  },
+  {
+    "path": "weights/weapon-model/exp3/opt.yaml",
+    "bytes": 1023
+  },
+  {
+    "path": "weights/weapon-model/exp3/results.csv",
+    "bytes": 48792
+  },
+  {
+    "path": "weights/weapon-model/exp3/results.png",
+    "bytes": 343034
+  },
+  {
+    "path": "weights/weapon-model/exp3/train_batch0.jpg",
+    "bytes": 523707
+  },
+  {
+    "path": "weights/weapon-model/exp3/train_batch1.jpg",
+    "bytes": 559467
+  },
+  {
+    "path": "weights/weapon-model/exp3/train_batch2.jpg",
+    "bytes": 535100
+  },
+  {
+    "path": "weights/weapon-model/exp3/val_batch0_labels.jpg",
+    "bytes": 263896
+  },
+  {
+    "path": "weights/weapon-model/exp3/val_batch0_pred.jpg",
+    "bytes": 267502
+  },
+  {
+    "path": "weights/weapon-model/exp3/val_batch1_labels.jpg",
+    "bytes": 247379
+  },
+  {
+    "path": "weights/weapon-model/exp3/val_batch1_pred.jpg",
+    "bytes": 248021
+  },
+  {
+    "path": "weights/weapon-model/exp3/val_batch2_labels.jpg",
+    "bytes": 256451
+  },
+  {
+    "path": "weights/weapon-model/exp3/val_batch2_pred.jpg",
+    "bytes": 258457
+  },
+  {
+    "path": "weights/weapon-model/exp4/BoxF1_curve.png",
+    "bytes": 207017
+  },
+  {
+    "path": "weights/weapon-model/exp4/BoxPR_curve.png",
+    "bytes": 136021
+  },
+  {
+    "path": "weights/weapon-model/exp4/BoxP_curve.png",
+    "bytes": 155476
+  },
+  {
+    "path": "weights/weapon-model/exp4/BoxR_curve.png",
+    "bytes": 182981
+  },
+  {
+    "path": "weights/weapon-model/exp4/confusion_matrix.png",
+    "bytes": 121609
+  },
+  {
+    "path": "weights/weapon-model/exp4/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/weapon-model/exp4/labels.jpg",
+    "bytes": 144125
+  },
+  {
+    "path": "weights/weapon-model/exp4/labels_correlogram.jpg",
+    "bytes": 272323
+  },
+  {
+    "path": "weights/weapon-model/exp4/MaskF1_curve.png",
+    "bytes": 206888
+  },
+  {
+    "path": "weights/weapon-model/exp4/MaskPR_curve.png",
+    "bytes": 141105
+  },
+  {
+    "path": "weights/weapon-model/exp4/MaskP_curve.png",
+    "bytes": 155872
+  },
+  {
+    "path": "weights/weapon-model/exp4/MaskR_curve.png",
+    "bytes": 182413
+  },
+  {
+    "path": "weights/weapon-model/exp4/opt.yaml",
+    "bytes": 1024
+  },
+  {
+    "path": "weights/weapon-model/exp4/results.csv",
+    "bytes": 48792
+  },
+  {
+    "path": "weights/weapon-model/exp4/results.png",
+    "bytes": 337749
+  },
+  {
+    "path": "weights/weapon-model/exp4/train_batch0.jpg",
+    "bytes": 541466
+  },
+  {
+    "path": "weights/weapon-model/exp4/train_batch1.jpg",
+    "bytes": 577341
+  },
+  {
+    "path": "weights/weapon-model/exp4/train_batch2.jpg",
+    "bytes": 559099
+  },
+  {
+    "path": "weights/weapon-model/exp4/val_batch0_labels.jpg",
+    "bytes": 248735
+  },
+  {
+    "path": "weights/weapon-model/exp4/val_batch0_pred.jpg",
+    "bytes": 250621
+  },
+  {
+    "path": "weights/weapon-model/exp4/val_batch1_labels.jpg",
+    "bytes": 249346
+  },
+  {
+    "path": "weights/weapon-model/exp4/val_batch1_pred.jpg",
+    "bytes": 252083
+  },
+  {
+    "path": "weights/weapon-model/exp4/val_batch2_labels.jpg",
+    "bytes": 250981
+  },
+  {
+    "path": "weights/weapon-model/exp4/val_batch2_pred.jpg",
+    "bytes": 254829
+  },
+  {
+    "path": "weights/weapon-model/exp4/weights/best.wts",
+    "bytes": 66935793
+  },
+  {
+    "path": "weights/weapon-model/exp4/weights/last.pt",
+    "bytes": 15194275
+  },
+  {
+    "path": "weights/weapon-model/exp3/weights/best.pt",
+    "bytes": 15194275
+  },
+  {
+    "path": "weights/weapon-model/exp3/weights/best.wts",
+    "bytes": 66935793
+  },
+  {
+    "path": "weights/weapon-model/exp3/weights/last.pt",
+    "bytes": 15194275
+  },
+  {
+    "path": "weights/weapon-model/exp/weights/best.pt",
+    "bytes": 15194275
+  },
+  {
+    "path": "weights/weapon-model/exp/weights/best.wts",
+    "bytes": 66935793
+  },
+  {
+    "path": "weights/weapon-model/exp/weights/last.pt",
+    "bytes": 15194275
+  },
+  {
+    "path": "weights/pet-detection/exp10/confusion_matrix.png",
+    "bytes": 95403
+  },
+  {
+    "path": "weights/pet-detection/exp10/F1_curve.png",
+    "bytes": 137025
+  },
+  {
+    "path": "weights/pet-detection/exp10/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/pet-detection/exp10/labels.jpg",
+    "bytes": 205532
+  },
+  {
+    "path": "weights/pet-detection/exp10/labels_correlogram.jpg",
+    "bytes": 260303
+  },
+  {
+    "path": "weights/pet-detection/exp10/opt.yaml",
+    "bytes": 1115
+  },
+  {
+    "path": "weights/pet-detection/exp10/PR_curve.png",
+    "bytes": 106039
+  },
+  {
+    "path": "weights/pet-detection/exp10/P_curve.png",
+    "bytes": 108971
+  },
+  {
+    "path": "weights/pet-detection/exp10/results.csv",
+    "bytes": 29694
+  },
+  {
+    "path": "weights/pet-detection/exp10/results.png",
+    "bytes": 284659
+  },
+  {
+    "path": "weights/pet-detection/exp10/R_curve.png",
+    "bytes": 137821
+  },
+  {
+    "path": "weights/pet-detection/exp10/train_batch0.jpg",
+    "bytes": 559911
+  },
+  {
+    "path": "weights/pet-detection/exp10/train_batch1.jpg",
+    "bytes": 536854
+  },
+  {
+    "path": "weights/pet-detection/exp10/train_batch2.jpg",
+    "bytes": 521230
+  },
+  {
+    "path": "weights/pet-detection/exp10/val_batch0_labels.jpg",
+    "bytes": 431754
+  },
+  {
+    "path": "weights/pet-detection/exp10/val_batch0_pred.jpg",
+    "bytes": 433150
+  },
+  {
+    "path": "weights/pet-detection/exp10/val_batch1_labels.jpg",
+    "bytes": 478965
+  },
+  {
+    "path": "weights/pet-detection/exp10/val_batch1_pred.jpg",
+    "bytes": 481110
+  },
+  {
+    "path": "weights/pet-detection/exp10/val_batch2_labels.jpg",
+    "bytes": 448397
+  },
+  {
+    "path": "weights/pet-detection/exp10/val_batch2_pred.jpg",
+    "bytes": 450903
+  },
+  {
+    "path": "weights/pet-detection/exp32/confusion_matrix.png",
+    "bytes": 97670
+  },
+  {
+    "path": "weights/pet-detection/exp32/F1_curve.png",
+    "bytes": 145069
+  },
+  {
+    "path": "weights/pet-detection/exp32/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/pet-detection/exp32/labels.jpg",
+    "bytes": 201556
+  },
+  {
+    "path": "weights/pet-detection/exp32/labels_correlogram.jpg",
+    "bytes": 225193
+  },
+  {
+    "path": "weights/pet-detection/exp32/opt.yaml",
+    "bytes": 1115
+  },
+  {
+    "path": "weights/pet-detection/exp32/PR_curve.png",
+    "bytes": 103923
+  },
+  {
+    "path": "weights/pet-detection/exp32/P_curve.png",
+    "bytes": 111626
+  },
+  {
+    "path": "weights/pet-detection/exp32/results.csv",
+    "bytes": 29694
+  },
+  {
+    "path": "weights/pet-detection/exp32/results.png",
+    "bytes": 288441
+  },
+  {
+    "path": "weights/pet-detection/exp32/R_curve.png",
+    "bytes": 142600
+  },
+  {
+    "path": "weights/pet-detection/exp32/train_batch0.jpg",
+    "bytes": 552394
+  },
+  {
+    "path": "weights/pet-detection/exp32/train_batch1.jpg",
+    "bytes": 577496
+  },
+  {
+    "path": "weights/pet-detection/exp32/train_batch2.jpg",
+    "bytes": 550457
+  },
+  {
+    "path": "weights/pet-detection/exp32/val_batch0_labels.jpg",
+    "bytes": 408358
+  },
+  {
+    "path": "weights/pet-detection/exp32/val_batch0_pred.jpg",
+    "bytes": 413747
+  },
+  {
+    "path": "weights/pet-detection/exp32/val_batch1_labels.jpg",
+    "bytes": 455037
+  },
+  {
+    "path": "weights/pet-detection/exp32/val_batch1_pred.jpg",
+    "bytes": 455654
+  },
+  {
+    "path": "weights/pet-detection/exp32/val_batch2_labels.jpg",
+    "bytes": 461811
+  },
+  {
+    "path": "weights/pet-detection/exp32/val_batch2_pred.jpg",
+    "bytes": 462443
+  },
+  {
+    "path": "weights/pet-detection/exp32/weights/best.wts",
+    "bytes": 63408358
+  },
+  {
+    "path": "weights/pet-detection/exp32/weights/last.pt",
+    "bytes": 14372349
+  },
+  {
+    "path": "weights/pet-detection/exp10/weights/best.pt",
+    "bytes": 14372349
+  },
+  {
+    "path": "weights/pet-detection/exp10/weights/best.wts",
+    "bytes": 63408358
+  },
+  {
+    "path": "weights/pet-detection/exp10/weights/last.pt",
+    "bytes": 14372349
+  },
+  {
+    "path": "weights/new-vehicle/exp33/confusion_matrix.png",
+    "bytes": 171008
+  },
+  {
+    "path": "weights/new-vehicle/exp33/F1_curve.png",
+    "bytes": 326345
+  },
+  {
+    "path": "weights/new-vehicle/exp33/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/new-vehicle/exp33/labels.jpg",
+    "bytes": 175511
+  },
+  {
+    "path": "weights/new-vehicle/exp33/labels_correlogram.jpg",
+    "bytes": 277048
+  },
+  {
+    "path": "weights/new-vehicle/exp33/opt.yaml",
+    "bytes": 1113
+  },
+  {
+    "path": "weights/new-vehicle/exp33/PR_curve.png",
+    "bytes": 249610
+  },
+  {
+    "path": "weights/new-vehicle/exp33/P_curve.png",
+    "bytes": 267293
+  },
+  {
+    "path": "weights/new-vehicle/exp33/results.csv",
+    "bytes": 29694
+  },
+  {
+    "path": "weights/new-vehicle/exp33/results.png",
+    "bytes": 267994
+  },
+  {
+    "path": "weights/new-vehicle/exp33/R_curve.png",
+    "bytes": 305718
+  },
+  {
+    "path": "weights/new-vehicle/exp33/train_batch0.jpg",
+    "bytes": 671503
+  },
+  {
+    "path": "weights/new-vehicle/exp33/train_batch1.jpg",
+    "bytes": 604089
+  },
+  {
+    "path": "weights/new-vehicle/exp33/train_batch2.jpg",
+    "bytes": 674907
+  },
+  {
+    "path": "weights/new-vehicle/exp33/val_batch0_labels.jpg",
+    "bytes": 350138
+  },
+  {
+    "path": "weights/new-vehicle/exp33/val_batch0_pred.jpg",
+    "bytes": 355900
+  },
+  {
+    "path": "weights/new-vehicle/exp33/val_batch1_labels.jpg",
+    "bytes": 558615
+  },
+  {
+    "path": "weights/new-vehicle/exp33/val_batch1_pred.jpg",
+    "bytes": 565538
+  },
+  {
+    "path": "weights/new-vehicle/exp33/val_batch2_labels.jpg",
+    "bytes": 547194
+  },
+  {
+    "path": "weights/new-vehicle/exp33/val_batch2_pred.jpg",
+    "bytes": 548941
+  },
+  {
+    "path": "weights/new-vehicle/exp33/weights/best.wts",
+    "bytes": 63553996
+  },
+  {
+    "path": "weights/new-vehicle/exp33/weights/last.pt",
+    "bytes": 14425853
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/confusion_matrix.png",
+    "bytes": 201625
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/F1_curve.png",
+    "bytes": 286851
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/labels.jpg",
+    "bytes": 137228
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/labels_correlogram.jpg",
+    "bytes": 231724
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/opt.yaml",
+    "bytes": 1145
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/PR_curve.png",
+    "bytes": 215597
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/P_curve.png",
+    "bytes": 231140
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/results.csv",
+    "bytes": 29694
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/results.png",
+    "bytes": 262293
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/R_curve.png",
+    "bytes": 256817
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/train_batch0.jpg",
+    "bytes": 617064
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/train_batch1.jpg",
+    "bytes": 640417
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/train_batch2.jpg",
+    "bytes": 643681
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/val_batch0_labels.jpg",
+    "bytes": 371297
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/val_batch0_pred.jpg",
+    "bytes": 374028
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/val_batch1_labels.jpg",
+    "bytes": 384912
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/val_batch1_pred.jpg",
+    "bytes": 387441
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/val_batch2_labels.jpg",
+    "bytes": 387978
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/val_batch2_pred.jpg",
+    "bytes": 390948
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/weights/best.wts",
+    "bytes": 63529723
+  },
+  {
+    "path": "weights/malabar-somajiguda/exp5/weights/last.pt",
+    "bytes": 14378301
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/confusion_matrix.png",
+    "bytes": 175171
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/F1_curve.png",
+    "bytes": 265140
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/labels.jpg",
+    "bytes": 148482
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/labels_correlogram.jpg",
+    "bytes": 216126
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/opt.yaml",
+    "bytes": 1126
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/PR_curve.png",
+    "bytes": 228259
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/P_curve.png",
+    "bytes": 254892
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/results.csv",
+    "bytes": 29694
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/results.png",
+    "bytes": 267272
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/R_curve.png",
+    "bytes": 248534
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/train_batch0.jpg",
+    "bytes": 491676
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/train_batch1.jpg",
+    "bytes": 507812
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/train_batch2.jpg",
+    "bytes": 486307
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/val_batch0_labels.jpg",
+    "bytes": 457416
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/val_batch0_pred.jpg",
+    "bytes": 464093
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/val_batch1_labels.jpg",
+    "bytes": 532267
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/val_batch1_pred.jpg",
+    "bytes": 540272
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/val_batch2_labels.jpg",
+    "bytes": 568747
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/val_batch2_pred.jpg",
+    "bytes": 582064
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/confusion_matrix.png",
+    "bytes": 145685
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/F1_curve.png",
+    "bytes": 173872
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/labels.jpg",
+    "bytes": 171690
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/labels_correlogram.jpg",
+    "bytes": 169958
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/opt.yaml",
+    "bytes": 1126
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/PR_curve.png",
+    "bytes": 102537
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/P_curve.png",
+    "bytes": 123224
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/results.csv",
+    "bytes": 29694
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/results.png",
+    "bytes": 270147
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/R_curve.png",
+    "bytes": 157794
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/train_batch0.jpg",
+    "bytes": 455803
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/train_batch1.jpg",
+    "bytes": 482245
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/train_batch2.jpg",
+    "bytes": 463206
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/val_batch0_labels.jpg",
+    "bytes": 458480
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/val_batch0_pred.jpg",
+    "bytes": 479521
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/val_batch1_labels.jpg",
+    "bytes": 450569
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/val_batch1_pred.jpg",
+    "bytes": 483844
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/val_batch2_labels.jpg",
+    "bytes": 448978
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/val_batch2_pred.jpg",
+    "bytes": 490592
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/weights/best.wts",
+    "bytes": 63529723
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp35/weights/last.pt",
+    "bytes": 14431101
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/weights/best.pt",
+    "bytes": 42189161
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/weights/best.wts",
+    "bytes": 188371555
+  },
+  {
+    "path": "weights/Gender_Detection_4_class/exp30/weights/last.pt",
+    "bytes": 42189161
+  },
+  {
+    "path": "weights/gender-detection/exp14/confusion_matrix.png",
+    "bytes": 95702
+  },
+  {
+    "path": "weights/gender-detection/exp14/F1_curve.png",
+    "bytes": 109690
+  },
+  {
+    "path": "weights/gender-detection/exp14/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/gender-detection/exp14/labels.jpg",
+    "bytes": 190815
+  },
+  {
+    "path": "weights/gender-detection/exp14/labels_correlogram.jpg",
+    "bytes": 230985
+  },
+  {
+    "path": "weights/gender-detection/exp14/opt.yaml",
+    "bytes": 1128
+  },
+  {
+    "path": "weights/gender-detection/exp14/PR_curve.png",
+    "bytes": 84906
+  },
+  {
+    "path": "weights/gender-detection/exp14/P_curve.png",
+    "bytes": 94841
+  },
+  {
+    "path": "weights/gender-detection/exp14/results.csv",
+    "bytes": 29694
+  },
+  {
+    "path": "weights/gender-detection/exp14/results.png",
+    "bytes": 290796
+  },
+  {
+    "path": "weights/gender-detection/exp14/R_curve.png",
+    "bytes": 112767
+  },
+  {
+    "path": "weights/gender-detection/exp14/train_batch0.jpg",
+    "bytes": 764173
+  },
+  {
+    "path": "weights/gender-detection/exp14/train_batch1.jpg",
+    "bytes": 789976
+  },
+  {
+    "path": "weights/gender-detection/exp14/train_batch2.jpg",
+    "bytes": 755923
+  },
+  {
+    "path": "weights/gender-detection/exp14/val_batch0_labels.jpg",
+    "bytes": 479655
+  },
+  {
+    "path": "weights/gender-detection/exp14/val_batch0_pred.jpg",
+    "bytes": 485618
+  },
+  {
+    "path": "weights/gender-detection/exp14/val_batch1_labels.jpg",
+    "bytes": 498848
+  },
+  {
+    "path": "weights/gender-detection/exp14/val_batch1_pred.jpg",
+    "bytes": 506415
+  },
+  {
+    "path": "weights/gender-detection/exp14/val_batch2_labels.jpg",
+    "bytes": 467944
+  },
+  {
+    "path": "weights/gender-detection/exp14/val_batch2_pred.jpg",
+    "bytes": 475202
+  },
+  {
+    "path": "weights/gender-detection/exp30/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/gender-detection/exp30/labels.jpg",
+    "bytes": 148482
+  },
+  {
+    "path": "weights/gender-detection/exp30/labels_correlogram.jpg",
+    "bytes": 216126
+  },
+  {
+    "path": "weights/gender-detection/exp30/opt.yaml",
+    "bytes": 1126
+  },
+  {
+    "path": "weights/gender-detection/exp30/results.csv",
+    "bytes": 2058
+  },
+  {
+    "path": "weights/gender-detection/exp30/train_batch0.jpg",
+    "bytes": 491676
+  },
+  {
+    "path": "weights/gender-detection/exp30/train_batch1.jpg",
+    "bytes": 507812
+  },
+  {
+    "path": "weights/gender-detection/exp30/train_batch2.jpg",
+    "bytes": 486307
+  },
+  {
+    "path": "weights/gender-detection/exp30/weights/last.pt",
+    "bytes": 167860475
+  },
+  {
+    "path": "weights/gender-detection/exp14/weights/best.pt",
+    "bytes": 14446333
+  },
+  {
+    "path": "weights/gender-detection/exp14/weights/best.wts",
+    "bytes": 63408358
+  },
+  {
+    "path": "weights/gender-detection/exp14/weights/last.pt",
+    "bytes": 14446333
+  },
+  {
+    "path": "weights/deepfashion/exp2/BoxF1_curve.png",
+    "bytes": 461570
+  },
+  {
+    "path": "weights/deepfashion/exp2/BoxPR_curve.png",
+    "bytes": 460833
+  },
+  {
+    "path": "weights/deepfashion/exp2/BoxP_curve.png",
+    "bytes": 497209
+  },
+  {
+    "path": "weights/deepfashion/exp2/BoxR_curve.png",
+    "bytes": 468008
+  },
+  {
+    "path": "weights/deepfashion/exp2/confusion_matrix.png",
+    "bytes": 364493
+  },
+  {
+    "path": "weights/deepfashion/exp2/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/deepfashion/exp2/labels.jpg",
+    "bytes": 205396
+  },
+  {
+    "path": "weights/deepfashion/exp2/labels_correlogram.jpg",
+    "bytes": 250501
+  },
+  {
+    "path": "weights/deepfashion/exp2/MaskF1_curve.png",
+    "bytes": 464847
+  },
+  {
+    "path": "weights/deepfashion/exp2/MaskPR_curve.png",
+    "bytes": 466643
+  },
+  {
+    "path": "weights/deepfashion/exp2/MaskP_curve.png",
+    "bytes": 495595
+  },
+  {
+    "path": "weights/deepfashion/exp2/MaskR_curve.png",
+    "bytes": 470976
+  },
+  {
+    "path": "weights/deepfashion/exp2/opt.yaml",
+    "bytes": 1010
+  },
+  {
+    "path": "weights/deepfashion/exp2/results.csv",
+    "bytes": 48792
+  },
+  {
+    "path": "weights/deepfashion/exp2/results.png",
+    "bytes": 332435
+  },
+  {
+    "path": "weights/deepfashion/exp2/train_batch0.jpg",
+    "bytes": 428575
+  },
+  {
+    "path": "weights/deepfashion/exp2/train_batch1.jpg",
+    "bytes": 409373
+  },
+  {
+    "path": "weights/deepfashion/exp2/train_batch2.jpg",
+    "bytes": 461218
+  },
+  {
+    "path": "weights/deepfashion/exp2/val_batch0_pred.jpg",
+    "bytes": 455248
+  },
+  {
+    "path": "weights/deepfashion/exp2/val_batch1_pred.jpg",
+    "bytes": 446635
+  },
+  {
+    "path": "weights/deepfashion/exp2/val_batch2_labels.jpg",
+    "bytes": 540897
+  },
+  {
+    "path": "weights/deepfashion/exp2/val_batch2_pred.jpg",
+    "bytes": 554520
+  },
+  {
+    "path": "weights/deepfashion/exp6/BoxF1_curve.png",
+    "bytes": 467449
+  },
+  {
+    "path": "weights/deepfashion/exp6/BoxPR_curve.png",
+    "bytes": 465191
+  },
+  {
+    "path": "weights/deepfashion/exp6/BoxP_curve.png",
+    "bytes": 467114
+  },
+  {
+    "path": "weights/deepfashion/exp6/BoxR_curve.png",
+    "bytes": 477936
+  },
+  {
+    "path": "weights/deepfashion/exp6/confusion_matrix.png",
+    "bytes": 357990
+  },
+  {
+    "path": "weights/deepfashion/exp6/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/deepfashion/exp6/labels.jpg",
+    "bytes": 205396
+  },
+  {
+    "path": "weights/deepfashion/exp6/labels_correlogram.jpg",
+    "bytes": 250501
+  },
+  {
+    "path": "weights/deepfashion/exp6/MaskF1_curve.png",
+    "bytes": 467191
+  },
+  {
+    "path": "weights/deepfashion/exp6/MaskPR_curve.png",
+    "bytes": 472455
+  },
+  {
+    "path": "weights/deepfashion/exp6/MaskP_curve.png",
+    "bytes": 466066
+  },
+  {
+    "path": "weights/deepfashion/exp6/MaskR_curve.png",
+    "bytes": 480289
+  },
+  {
+    "path": "weights/deepfashion/exp6/opt.yaml",
+    "bytes": 1030
+  },
+  {
+    "path": "weights/deepfashion/exp6/results.csv",
+    "bytes": 15192
+  },
+  {
+    "path": "weights/deepfashion/exp6/results.png",
+    "bytes": 349741
+  },
+  {
+    "path": "weights/deepfashion/exp6/train_batch0.jpg",
+    "bytes": 428575
+  },
+  {
+    "path": "weights/deepfashion/exp6/train_batch1.jpg",
+    "bytes": 409373
+  },
+  {
+    "path": "weights/deepfashion/exp6/train_batch2.jpg",
+    "bytes": 461218
+  },
+  {
+    "path": "weights/deepfashion/exp6/val_batch0_pred.jpg",
+    "bytes": 455774
+  },
+  {
+    "path": "weights/deepfashion/exp6/val_batch1_pred.jpg",
+    "bytes": 443984
+  },
+  {
+    "path": "weights/deepfashion/exp6/val_batch2_labels.jpg",
+    "bytes": 540897
+  },
+  {
+    "path": "weights/deepfashion/exp6/val_batch2_pred.jpg",
+    "bytes": 550771
+  },
+  {
+    "path": "weights/deepfashion/exp8/BoxF1_curve.png",
+    "bytes": 462781
+  },
+  {
+    "path": "weights/deepfashion/exp8/BoxPR_curve.png",
+    "bytes": 466595
+  },
+  {
+    "path": "weights/deepfashion/exp8/BoxP_curve.png",
+    "bytes": 473203
+  },
+  {
+    "path": "weights/deepfashion/exp8/BoxR_curve.png",
+    "bytes": 473170
+  },
+  {
+    "path": "weights/deepfashion/exp8/confusion_matrix.png",
+    "bytes": 360878
+  },
+  {
+    "path": "weights/deepfashion/exp8/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/deepfashion/exp8/labels.jpg",
+    "bytes": 205396
+  },
+  {
+    "path": "weights/deepfashion/exp8/labels_correlogram.jpg",
+    "bytes": 250501
+  },
+  {
+    "path": "weights/deepfashion/exp8/MaskF1_curve.png",
+    "bytes": 462285
+  },
+  {
+    "path": "weights/deepfashion/exp8/MaskPR_curve.png",
+    "bytes": 470765
+  },
+  {
+    "path": "weights/deepfashion/exp8/MaskP_curve.png",
+    "bytes": 467219
+  },
+  {
+    "path": "weights/deepfashion/exp8/MaskR_curve.png",
+    "bytes": 479049
+  },
+  {
+    "path": "weights/deepfashion/exp8/opt.yaml",
+    "bytes": 1030
+  },
+  {
+    "path": "weights/deepfashion/exp8/results.csv",
+    "bytes": 24792
+  },
+  {
+    "path": "weights/deepfashion/exp8/results.png",
+    "bytes": 354974
+  },
+  {
+    "path": "weights/deepfashion/exp8/train_batch0.jpg",
+    "bytes": 428575
+  },
+  {
+    "path": "weights/deepfashion/exp8/train_batch1.jpg",
+    "bytes": 409373
+  },
+  {
+    "path": "weights/deepfashion/exp8/train_batch2.jpg",
+    "bytes": 461218
+  },
+  {
+    "path": "weights/deepfashion/exp8/val_batch0_pred.jpg",
+    "bytes": 463736
+  },
+  {
+    "path": "weights/deepfashion/exp8/val_batch1_pred.jpg",
+    "bytes": 445481
+  },
+  {
+    "path": "weights/deepfashion/exp8/val_batch2_labels.jpg",
+    "bytes": 540897
+  },
+  {
+    "path": "weights/deepfashion/exp8/val_batch2_pred.jpg",
+    "bytes": 551304
+  },
+  {
+    "path": "weights/deepfashion/result/1_dress_19_1.jpg",
+    "bytes": 272023
+  },
+  {
+    "path": "weights/deepfashion/result/1_dress_19_2.jpg",
+    "bytes": 304309
+  },
+  {
+    "path": "weights/deepfashion/result/1_dress_19_3.jpg",
+    "bytes": 332987
+  },
+  {
+    "path": "weights/deepfashion/result/1_dress_19_4.jpg",
+    "bytes": 342121
+  },
+  {
+    "path": "weights/deepfashion/result/1_dress_19_5.jpg",
+    "bytes": 338754
+  },
+  {
+    "path": "weights/deepfashion/result/1_dress_19_6.jpg",
+    "bytes": 314243
+  },
+  {
+    "path": "weights/deepfashion/result/1_dress_19_7.jpg",
+    "bytes": 288088
+  },
+  {
+    "path": "weights/deepfashion/result/1_dress_19_8.jpg",
+    "bytes": 268032
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_1.jpg",
+    "bytes": 286004
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_10.jpg",
+    "bytes": 232236
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_11.jpg",
+    "bytes": 214595
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_12.jpg",
+    "bytes": 189790
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_13.jpg",
+    "bytes": 188965
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_14.jpg",
+    "bytes": 198012
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_15.jpg",
+    "bytes": 219890
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_16.jpg",
+    "bytes": 212513
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_2.jpg",
+    "bytes": 288395
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_3.jpg",
+    "bytes": 297352
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_4.jpg",
+    "bytes": 340682
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_5.jpg",
+    "bytes": 322006
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_6.jpg",
+    "bytes": 304343
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_7.jpg",
+    "bytes": 279280
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_8.jpg",
+    "bytes": 253842
+  },
+  {
+    "path": "weights/deepfashion/result/2_dress_19_9.jpg",
+    "bytes": 232835
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_24.jpg",
+    "bytes": 255619
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_25.jpg",
+    "bytes": 263498
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_26.jpg",
+    "bytes": 267879
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_27.jpg",
+    "bytes": 265062
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_28.jpg",
+    "bytes": 276995
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_29.jpg",
+    "bytes": 277704
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_30.jpg",
+    "bytes": 285406
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_31.jpg",
+    "bytes": 287073
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_32.jpg",
+    "bytes": 286904
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_33.jpg",
+    "bytes": 288011
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_34.jpg",
+    "bytes": 290979
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_35.jpg",
+    "bytes": 289038
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_36.jpg",
+    "bytes": 272935
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_37.jpg",
+    "bytes": 287390
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_38.jpg",
+    "bytes": 286268
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_39.jpg",
+    "bytes": 286042
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_40.jpg",
+    "bytes": 273846
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_41.jpg",
+    "bytes": 274898
+  },
+  {
+    "path": "weights/deepfashion/result/dress2_42.jpg",
+    "bytes": 269944
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_1.jpg",
+    "bytes": 351527
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_10.jpg",
+    "bytes": 296658
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_11.jpg",
+    "bytes": 279508
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_12.jpg",
+    "bytes": 281152
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_13.jpg",
+    "bytes": 283442
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_14.jpg",
+    "bytes": 280700
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_15.jpg",
+    "bytes": 263644
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_2.jpg",
+    "bytes": 382819
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_3.jpg",
+    "bytes": 417453
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_4.jpg",
+    "bytes": 428259
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_5.jpg",
+    "bytes": 396134
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_6.jpg",
+    "bytes": 364378
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_7.jpg",
+    "bytes": 352789
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_8.jpg",
+    "bytes": 335916
+  },
+  {
+    "path": "weights/deepfashion/result/dress3_9.jpg",
+    "bytes": 297243
+  },
+  {
+    "path": "weights/deepfashion/result/dress_1.jpg",
+    "bytes": 379083
+  },
+  {
+    "path": "weights/deepfashion/result/dress_10.jpg",
+    "bytes": 302589
+  },
+  {
+    "path": "weights/deepfashion/result/dress_11.jpg",
+    "bytes": 289489
+  },
+  {
+    "path": "weights/deepfashion/result/dress_12.jpg",
+    "bytes": 294694
+  },
+  {
+    "path": "weights/deepfashion/result/dress_13.jpg",
+    "bytes": 289250
+  },
+  {
+    "path": "weights/deepfashion/result/dress_14.jpg",
+    "bytes": 289007
+  },
+  {
+    "path": "weights/deepfashion/result/dress_15.jpg",
+    "bytes": 285863
+  },
+  {
+    "path": "weights/deepfashion/result/dress_16.jpg",
+    "bytes": 276641
+  },
+  {
+    "path": "weights/deepfashion/result/dress_17.jpg",
+    "bytes": 286655
+  },
+  {
+    "path": "weights/deepfashion/result/dress_18.jpg",
+    "bytes": 271578
+  },
+  {
+    "path": "weights/deepfashion/result/dress_19.jpg",
+    "bytes": 271280
+  },
+  {
+    "path": "weights/deepfashion/result/dress_2.jpg",
+    "bytes": 428910
+  },
+  {
+    "path": "weights/deepfashion/result/dress_20.jpg",
+    "bytes": 271714
+  },
+  {
+    "path": "weights/deepfashion/result/dress_21.jpg",
+    "bytes": 282416
+  },
+  {
+    "path": "weights/deepfashion/result/dress_22.jpg",
+    "bytes": 276450
+  },
+  {
+    "path": "weights/deepfashion/result/dress_23.jpg",
+    "bytes": 252584
+  },
+  {
+    "path": "weights/deepfashion/result/dress_24.jpg",
+    "bytes": 251694
+  },
+  {
+    "path": "weights/deepfashion/result/dress_25.jpg",
+    "bytes": 249017
+  },
+  {
+    "path": "weights/deepfashion/result/dress_26.jpg",
+    "bytes": 250295
+  },
+  {
+    "path": "weights/deepfashion/result/dress_27.jpg",
+    "bytes": 257705
+  },
+  {
+    "path": "weights/deepfashion/result/dress_28.jpg",
+    "bytes": 275604
+  },
+  {
+    "path": "weights/deepfashion/result/dress_29.jpg",
+    "bytes": 276077
+  },
+  {
+    "path": "weights/deepfashion/result/dress_3.jpg",
+    "bytes": 450710
+  },
+  {
+    "path": "weights/deepfashion/result/dress_30.jpg",
+    "bytes": 274728
+  },
+  {
+    "path": "weights/deepfashion/result/dress_31.jpg",
+    "bytes": 272574
+  },
+  {
+    "path": "weights/deepfashion/result/dress_32.jpg",
+    "bytes": 269898
+  },
+  {
+    "path": "weights/deepfashion/result/dress_33.jpg",
+    "bytes": 253074
+  },
+  {
+    "path": "weights/deepfashion/result/dress_34.jpg",
+    "bytes": 274902
+  },
+  {
+    "path": "weights/deepfashion/result/dress_35.jpg",
+    "bytes": 273453
+  },
+  {
+    "path": "weights/deepfashion/result/dress_36.jpg",
+    "bytes": 270555
+  },
+  {
+    "path": "weights/deepfashion/result/dress_37.jpg",
+    "bytes": 269781
+  },
+  {
+    "path": "weights/deepfashion/result/dress_38.jpg",
+    "bytes": 271367
+  },
+  {
+    "path": "weights/deepfashion/result/dress_39.jpg",
+    "bytes": 253040
+  },
+  {
+    "path": "weights/deepfashion/result/dress_4.jpg",
+    "bytes": 444411
+  },
+  {
+    "path": "weights/deepfashion/result/dress_40.jpg",
+    "bytes": 272995
+  },
+  {
+    "path": "weights/deepfashion/result/dress_41.jpg",
+    "bytes": 272459
+  },
+  {
+    "path": "weights/deepfashion/result/dress_42.jpg",
+    "bytes": 275212
+  },
+  {
+    "path": "weights/deepfashion/result/dress_43.jpg",
+    "bytes": 273051
+  },
+  {
+    "path": "weights/deepfashion/result/dress_44.jpg",
+    "bytes": 255857
+  },
+  {
+    "path": "weights/deepfashion/result/dress_45.jpg",
+    "bytes": 272378
+  },
+  {
+    "path": "weights/deepfashion/result/dress_46.jpg",
+    "bytes": 255174
+  },
+  {
+    "path": "weights/deepfashion/result/dress_47.jpg",
+    "bytes": 251731
+  },
+  {
+    "path": "weights/deepfashion/result/dress_48.jpg",
+    "bytes": 273868
+  },
+  {
+    "path": "weights/deepfashion/result/dress_49.jpg",
+    "bytes": 272935
+  },
+  {
+    "path": "weights/deepfashion/result/dress_5.jpg",
+    "bytes": 426384
+  },
+  {
+    "path": "weights/deepfashion/result/dress_50.jpg",
+    "bytes": 277341
+  },
+  {
+    "path": "weights/deepfashion/result/dress_51.jpg",
+    "bytes": 258120
+  },
+  {
+    "path": "weights/deepfashion/result/dress_52.jpg",
+    "bytes": 269110
+  },
+  {
+    "path": "weights/deepfashion/result/dress_53.jpg",
+    "bytes": 274918
+  },
+  {
+    "path": "weights/deepfashion/result/dress_54.jpg",
+    "bytes": 273198
+  },
+  {
+    "path": "weights/deepfashion/result/dress_55.jpg",
+    "bytes": 271722
+  },
+  {
+    "path": "weights/deepfashion/result/dress_56.jpg",
+    "bytes": 278890
+  },
+  {
+    "path": "weights/deepfashion/result/dress_57.jpg",
+    "bytes": 277399
+  },
+  {
+    "path": "weights/deepfashion/result/dress_58.jpg",
+    "bytes": 280426
+  },
+  {
+    "path": "weights/deepfashion/result/dress_59.jpg",
+    "bytes": 275464
+  },
+  {
+    "path": "weights/deepfashion/result/dress_6.jpg",
+    "bytes": 385779
+  },
+  {
+    "path": "weights/deepfashion/result/dress_60.jpg",
+    "bytes": 279360
+  },
+  {
+    "path": "weights/deepfashion/result/dress_61.jpg",
+    "bytes": 279718
+  },
+  {
+    "path": "weights/deepfashion/result/dress_62.jpg",
+    "bytes": 278147
+  },
+  {
+    "path": "weights/deepfashion/result/dress_63.jpg",
+    "bytes": 276968
+  },
+  {
+    "path": "weights/deepfashion/result/dress_64.jpg",
+    "bytes": 275721
+  },
+  {
+    "path": "weights/deepfashion/result/dress_65.jpg",
+    "bytes": 268895
+  },
+  {
+    "path": "weights/deepfashion/result/dress_66.jpg",
+    "bytes": 272659
+  },
+  {
+    "path": "weights/deepfashion/result/dress_67.jpg",
+    "bytes": 249169
+  },
+  {
+    "path": "weights/deepfashion/result/dress_68.jpg",
+    "bytes": 248215
+  },
+  {
+    "path": "weights/deepfashion/result/dress_69.jpg",
+    "bytes": 246809
+  },
+  {
+    "path": "weights/deepfashion/result/dress_7.jpg",
+    "bytes": 345990
+  },
+  {
+    "path": "weights/deepfashion/result/dress_70.jpg",
+    "bytes": 247480
+  },
+  {
+    "path": "weights/deepfashion/result/dress_71.jpg",
+    "bytes": 264642
+  },
+  {
+    "path": "weights/deepfashion/result/dress_72.jpg",
+    "bytes": 268552
+  },
+  {
+    "path": "weights/deepfashion/result/dress_73.jpg",
+    "bytes": 252574
+  },
+  {
+    "path": "weights/deepfashion/result/dress_74.jpg",
+    "bytes": 277431
+  },
+  {
+    "path": "weights/deepfashion/result/dress_75.jpg",
+    "bytes": 274224
+  },
+  {
+    "path": "weights/deepfashion/result/dress_76.jpg",
+    "bytes": 279081
+  },
+  {
+    "path": "weights/deepfashion/result/dress_77.jpg",
+    "bytes": 277792
+  },
+  {
+    "path": "weights/deepfashion/result/dress_78.jpg",
+    "bytes": 278263
+  },
+  {
+    "path": "weights/deepfashion/result/dress_79.jpg",
+    "bytes": 277786
+  },
+  {
+    "path": "weights/deepfashion/result/dress_8.jpg",
+    "bytes": 331068
+  },
+  {
+    "path": "weights/deepfashion/result/dress_80.jpg",
+    "bytes": 247503
+  },
+  {
+    "path": "weights/deepfashion/result/dress_81.jpg",
+    "bytes": 248961
+  },
+  {
+    "path": "weights/deepfashion/result/dress_82.jpg",
+    "bytes": 250136
+  },
+  {
+    "path": "weights/deepfashion/result/dress_83.jpg",
+    "bytes": 249393
+  },
+  {
+    "path": "weights/deepfashion/result/dress_84.jpg",
+    "bytes": 250240
+  },
+  {
+    "path": "weights/deepfashion/result/dress_85.jpg",
+    "bytes": 248986
+  },
+  {
+    "path": "weights/deepfashion/result/dress_86.jpg",
+    "bytes": 249756
+  },
+  {
+    "path": "weights/deepfashion/result/dress_87.jpg",
+    "bytes": 248338
+  },
+  {
+    "path": "weights/deepfashion/result/dress_88.jpg",
+    "bytes": 249854
+  },
+  {
+    "path": "weights/deepfashion/result/dress_89.jpg",
+    "bytes": 248639
+  },
+  {
+    "path": "weights/deepfashion/result/dress_9.jpg",
+    "bytes": 315342
+  },
+  {
+    "path": "weights/deepfashion/result/dress_90.jpg",
+    "bytes": 249936
+  },
+  {
+    "path": "weights/deepfashion/result/dress_91.jpg",
+    "bytes": 248352
+  },
+  {
+    "path": "weights/deepfashion/result/dress_92.jpg",
+    "bytes": 277514
+  },
+  {
+    "path": "weights/deepfashion/result/dress_93.jpg",
+    "bytes": 281186
+  },
+  {
+    "path": "weights/deepfashion/result/dress_94.jpg",
+    "bytes": 278086
+  },
+  {
+    "path": "weights/deepfashion/result/dress_95.jpg",
+    "bytes": 264263
+  },
+  {
+    "path": "weights/deepfashion/result/dress_96.jpg",
+    "bytes": 267231
+  },
+  {
+    "path": "weights/deepfashion/result/dress_97.jpg",
+    "bytes": 277273
+  },
+  {
+    "path": "weights/deepfashion/result/dress_98.jpg",
+    "bytes": 278038
+  },
+  {
+    "path": "weights/deepfashion/exp8/weights/last.pt",
+    "bytes": 43927695
+  },
+  {
+    "path": "weights/deepfashion/exp6/weights/best.pt",
+    "bytes": 43927695
+  },
+  {
+    "path": "weights/deepfashion/exp6/weights/last.pt",
+    "bytes": 43927695
+  },
+  {
+    "path": "weights/deepfashion/exp2/weights/best.pt",
+    "bytes": 15285411
+  },
+  {
+    "path": "weights/deepfashion/exp2/weights/best.wts",
+    "bytes": 67154250
+  },
+  {
+    "path": "weights/deepfashion/exp2/weights/last.pt",
+    "bytes": 15285411
+  },
+  {
+    "path": "weights/animal-detection/exp18/confusion_matrix.png",
+    "bytes": 137260
+  },
+  {
+    "path": "weights/animal-detection/exp18/F1_curve.png",
+    "bytes": 280874
+  },
+  {
+    "path": "weights/animal-detection/exp18/hyp.yaml",
+    "bytes": 373
+  },
+  {
+    "path": "weights/animal-detection/exp18/labels.jpg",
+    "bytes": 236794
+  },
+  {
+    "path": "weights/animal-detection/exp18/labels_correlogram.jpg",
+    "bytes": 254503
+  },
+  {
+    "path": "weights/animal-detection/exp18/opt.yaml",
+    "bytes": 1118
+  },
+  {
+    "path": "weights/animal-detection/exp18/PR_curve.png",
+    "bytes": 194069
+  },
+  {
+    "path": "weights/animal-detection/exp18/P_curve.png",
+    "bytes": 192787
+  },
+  {
+    "path": "weights/animal-detection/exp18/results.csv",
+    "bytes": 29694
+  },
+  {
+    "path": "weights/animal-detection/exp18/results.png",
+    "bytes": 282206
+  },
+  {
+    "path": "weights/animal-detection/exp18/R_curve.png",
+    "bytes": 259308
+  },
+  {
+    "path": "weights/animal-detection/exp18/train_batch0.jpg",
+    "bytes": 664879
+  },
+  {
+    "path": "weights/animal-detection/exp18/train_batch1.jpg",
+    "bytes": 694791
+  },
+  {
+    "path": "weights/animal-detection/exp18/train_batch2.jpg",
+    "bytes": 678616
+  },
+  {
+    "path": "weights/animal-detection/exp18/val_batch0_labels.jpg",
+    "bytes": 436101
+  },
+  {
+    "path": "weights/animal-detection/exp18/val_batch0_pred.jpg",
+    "bytes": 444427
+  },
+  {
+    "path": "weights/animal-detection/exp18/val_batch1_labels.jpg",
+    "bytes": 532705
+  },
+  {
+    "path": "weights/animal-detection/exp18/val_batch1_pred.jpg",
+    "bytes": 540946
+  },
+  {
+    "path": "weights/animal-detection/exp18/val_batch2_labels.jpg",
+    "bytes": 558129
+  },
+  {
+    "path": "weights/animal-detection/exp18/val_batch2_pred.jpg",
+    "bytes": 560883
+  },
+  {
+    "path": "weights/animal-detection/exp18/weights/best.wts",
+    "bytes": 63505450
+  },
+  {
+    "path": "weights/animal-detection/exp18/weights/last.pt",
+    "bytes": 14415101
+  }
+]

@@ -1,0 +1,10 @@
+*.sh text eol=lf
+models/**/*.bin filter=lfs diff=lfs merge=lfs -text
+models/**/*.hef filter=lfs diff=lfs merge=lfs -text
+models/**/*.pt filter=lfs diff=lfs merge=lfs -text
+models/**/*.engine filter=lfs diff=lfs merge=lfs -text
+models/**/*.onnx filter=lfs diff=lfs merge=lfs -text
+models/**/*.torchscript filter=lfs diff=lfs merge=lfs -text
+models/**/*.wts filter=lfs diff=lfs merge=lfs -text
+weights/age/model.onnx filter=lfs diff=lfs merge=lfs -text
+deploy/driver-bundles/*.tar.gz filter=lfs diff=lfs merge=lfs -text
